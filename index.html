@@ -650,7 +650,7 @@ import { getFirestore, doc, getDoc, setDoc, updateDoc, deleteDoc, deleteField, c
 if (window.TK_GATE) {
   const app = initializeApp({ apiKey: "AIzaSyBTcdYQxqnlGcd-Dm_GnQRrGBBVw1r7toc", authDomain: "toolkit-ftth.firebaseapp.com", projectId: "toolkit-ftth",
     storageBucket: "toolkit-ftth.firebasestorage.app", messagingSenderId: "451673237572", appId: "1:451673237572:web:c1be24d2cda9a5be8f7411" });
-  const OWNERS = ["sultan.andhikaaworkspace@gmail.com", "nurfajriatuzzahra@gmail.com", "maulanafahrozi99@gmail.com"];   // must match the Firestore rules
+  const OWNERS = ["mochibunbunny09@gmail.com", "nurfajriatuzzahra@gmail.com", "maulanafahrozi99@gmail.com"];   // must match the Firestore rules
   const auth = getAuth(app), db = getFirestore(app), $ = (id) => document.getElementById(id);
   const msg = (t) => { $("tkgatemsg").textContent = t; };
   const lock = () => document.documentElement.classList.add("tklocked");
